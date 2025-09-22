@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",       
+    "target": "es2020",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}
